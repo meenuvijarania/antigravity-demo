@@ -314,16 +314,20 @@ function Experience() {
           <span className="section-label">Background</span>
           <h2 className="section-title">Experience & Training</h2>
         </div>
-        <div className="glass-card exp-card fade-in" ref={ref1}>
-          <div className="exp-role">{experience.role}</div>
-          <div className="exp-title">{experience.title}</div>
-          <div className="exp-org">{experience.organisation}</div>
-          <div className="exp-env">
-            {experience.environment.split(', ').map((e, i) => (
-              <span className="skill-tag" key={i}>{e}</span>
-            ))}
-          </div>
-          <p className="exp-desc">{experience.description}</p>
+        <div className="experiences-list fade-in" ref={ref1}>
+          {experience.map((exp, index) => (
+            <div className="glass-card exp-card" key={index} style={{ marginBottom: index !== experience.length - 1 ? '20px' : 0 }}>
+              <div className="exp-role">{exp.role}</div>
+              <div className="exp-title">{exp.title}</div>
+              <div className="exp-org">{exp.organisation}</div>
+              <div className="exp-env">
+                {exp.environment.split(', ').map((e, i) => (
+                  <span className="skill-tag" key={i}>{e}</span>
+                ))}
+              </div>
+              <p className="exp-desc">{exp.description}</p>
+            </div>
+          ))}
         </div>
         <div className="section-header" style={{ marginTop: 60 }}>
           <span className="section-label">Professional Development</span>

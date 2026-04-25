@@ -1,9 +1,9 @@
 export const personalInfo = {
-  name: "Dr. Meenu Vijaraniya",
+  name: "Dr. Meenu Vijarania",
   title: "Associate Professor",
-  institution: "Amity University Haryana",
+  institution: "K R Mangalam University",
   tagline: "Researcher & Educator in Computer Networks, IoT & Machine Learning",
-  email: "mvijaraniya@ggn.amity.edu",
+  email: "meenuhans.83@gmail.com",
   location: "Gurgaon, Haryana, India",
   profileImage: "/profile.png",
   bio: `An accomplished Associate Professor with extensive expertise in Data Communication, Computer Networks, IoT, and Machine Learning. With a strong track record of published research in top-tier IEEE and Springer venues, 4 granted patents, and editorial roles in international publications, I am dedicated to advancing the frontiers of computing research while nurturing the next generation of engineers and innovators.`,
@@ -305,11 +305,21 @@ export const workshops = [
   },
 ];
 
-export const experience = {
-  title: "Design and Implementation of Real Time Transport Control Protocol",
-  organisation: "Joints Chip Technology Pvt. Ltd.",
-  role: "Software Trainee",
-  environment: "C++, Linux",
-  description:
-    "Aimed at designing OS portable & Application Architecture Independent, CPU and bandwidth efficient RTCP. Enhancement to the scalable timer algorithm for calculating when to send RTCP packets in order to minimize transmission in excess of the intended rate when many participants join a session simultaneously.",
-};
+export const experience = [
+  {
+    title: "Associate Professor",
+    organisation: "Amity University Haryana",
+    role: "Associate Professor",
+    environment: "Teaching, Research, Mentoring",
+    description:
+      "Served as an Associate Professor, focusing on Data Communication, Computer Networks, IoT, and Machine Learning. Published research in top-tier venues and engaged in academic administration and student mentoring.",
+  },
+  {
+    title: "Design and Implementation of Real Time Transport Control Protocol",
+    organisation: "Joints Chip Technology Pvt. Ltd.",
+    role: "Software Trainee",
+    environment: "C++, Linux",
+    description:
+      "Aimed at designing OS portable & Application Architecture Independent, CPU and bandwidth efficient RTCP. Enhancement to the scalable timer algorithm for calculating when to send RTCP packets in order to minimize transmission in excess of the intended rate when many participants join a session simultaneously.",
+  }
+];
